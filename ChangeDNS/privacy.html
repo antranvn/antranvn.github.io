@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy for Change DNS (No Root 5G/Wifi)</title>
+    <meta name="description" content="Privacy Policy for Change DNS (No Root 5G/Wifi). We do not log, inspect, or transmit your DNS queries, browsing history, or network traffic. No ads, no advertising ID, no account required.">
+    <link rel="canonical" href="https://antranvn.github.io/ChangeDNS/privacy.html">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f7;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: white;
+            min-height: 100vh;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            color: #1d1d1f;
+            font-weight: 600;
+        }
+
+        h2 {
+            font-size: 1.8em;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            color: #1d1d1f;
+            font-weight: 600;
+            padding-top: 20px;
+            border-top: 1px solid #e5e5e7;
+        }
+
+        h3 {
+            font-size: 1.3em;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            color: #333;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #515154;
+            line-height: 1.8;
+        }
+
+        ul {
+            margin-left: 30px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            color: #515154;
+            line-height: 1.8;
+        }
+
+        .last-updated {
+            font-size: 0.9em;
+            color: #86868b;
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+
+        .highlight {
+            background-color: #fef9e7;
+            padding: 20px;
+            border-left: 4px solid #f39c12;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .highlight p {
+            margin-bottom: 10px;
+        }
+
+        a {
+            color: #0071e3;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-section {
+            background-color: #f5f5f7;
+            padding: 30px;
+            border-radius: 12px;
+            margin-top: 40px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 0.95em;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 1px solid #e5e5e7;
+            color: #515154;
+            vertical-align: top;
+        }
+
+        th {
+            color: #1d1d1f;
+            font-weight: 600;
+            background-color: #f5f5f7;
+        }
+
+        .table-wrap {
+            overflow-x: auto;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 15px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+                margin-top: 30px;
+            }
+        }
+
+        strong {
+            color: #1d1d1f;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy for Change DNS</h1>
+        <p class="last-updated">Last updated: August 8, 2026</p>
+
+        <p><strong>CoolCool Studio</strong> ("we," "us," or "our") operates the mobile application <strong>Change DNS (No Root 5G/Wifi)</strong> (the "App"), available on Google Play as <code>com.andevstudioth.changedns</code>. This Privacy Policy explains what the App does and does not do with your information.</p>
+
+        <div class="highlight">
+            <p><strong>The short version:</strong></p>
+            <p>The App uses Android's VPN feature purely as a local mechanism to change your device's DNS servers. <strong>Your internet traffic is never routed through any server we operate.</strong> We do not log, inspect, store, or transmit your DNS queries, the websites you visit, or your browsing history — none of it ever leaves your device.</p>
+            <p>The App contains <strong>no advertising</strong>, does not collect your <strong>advertising ID</strong>, and does not require you to create an account.</p>
+        </div>
+
+        <h2>1. How the VPN Connection Works</h2>
+
+        <p>To change DNS settings on Android without root access, an app must use the Android <strong>VpnService</strong> API. This is the only mechanism Android provides for this purpose, and it is why the App appears as a VPN and shows a key icon in your status bar.</p>
+
+        <p>It is important to understand what this does and does not mean:</p>
+
+        <ul>
+            <li><strong>There is no remote VPN server.</strong> We do not operate any VPN, proxy, or DNS server. The App creates a local network interface on your device only.</li>
+            <li><strong>Your traffic is not sent to us.</strong> The connection exists solely to tell Android which DNS servers to use. Your traffic continues to travel directly over your normal mobile or Wi-Fi connection.</li>
+            <li><strong>We cannot see your activity.</strong> The App does not read, record, analyse, or forward your DNS queries, domain names, IP addresses you connect to, browsing history, or the contents of your network traffic.</li>
+            <li><strong>DNS queries go to the provider you choose.</strong> When you select a DNS server (for example Google DNS, Cloudflare, Quad9, OpenDNS, or a custom address you enter), your device sends DNS queries directly to that provider. Those queries are subject to that provider's own privacy policy, not ours. We encourage you to review the privacy policy of whichever DNS provider you select.</li>
+            <li><strong>Google Play Store is excluded</strong> from the local connection so that app downloads and updates continue to work normally.</li>
+        </ul>
+
+        <h2>2. Information Stored Only on Your Device</h2>
+
+        <p>The following information never leaves your device. It is stored locally and is deleted when you uninstall the App:</p>
+
+        <ul>
+            <li>Your selected DNS server and connection state</li>
+            <li>Any custom DNS server addresses you add</li>
+            <li>Your app preferences, including theme, start-on-boot, and auto-connect settings</li>
+            <li>Your App Lock settings and the reason for using the App that you optionally select during onboarding</li>
+        </ul>
+
+        <h3>2.1 App Lock and Biometrics</h3>
+        <p>If you enable App Lock, authentication is performed entirely by the Android operating system using your device's existing biometric or device-credential setup. <strong>We never receive, see, or store your fingerprint, face data, PIN, pattern, or password.</strong> The App only receives a confirmation from Android that authentication succeeded or failed.</p>
+
+        <h2>3. Information We Collect</h2>
+
+        <p>The App uses a small number of third-party services to keep the App working, to fix crashes, and to manage subscriptions. Through these services, the following limited information is collected:</p>
+
+        <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Information</th>
+                    <th>Why</th>
+                    <th>Service</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>App interactions</strong> — screens viewed, sessions, feature usage, and the onboarding reason you select</td>
+                    <td>Analytics: to understand which features are used and improve the App</td>
+                    <td>Google Firebase Analytics</td>
+                </tr>
+                <tr>
+                    <td><strong>Crash logs and diagnostics</strong> — stack traces, app state at the time of a crash</td>
+                    <td>Analytics: to identify and fix crashes and stability problems</td>
+                    <td>Google Firebase Crashlytics</td>
+                </tr>
+                <tr>
+                    <td><strong>Approximate location</strong> — a coarse, city or region level location derived from your masked IP address, plus country code</td>
+                    <td>Analytics, and app functionality such as delivering the correct configuration</td>
+                    <td>Google Firebase Analytics and Remote Config</td>
+                </tr>
+                <tr>
+                    <td><strong>Purchase history</strong> — which subscription you hold and whether it is active</td>
+                    <td>App functionality: to unlock premium features you have paid for; and analytics</td>
+                    <td>RevenueCat, Google Play Billing</td>
+                </tr>
+                <tr>
+                    <td><strong>Device and other identifiers</strong> — app instance ID, Crashlytics installation ID, Firebase installation ID, and an anonymous RevenueCat user ID</td>
+                    <td>App functionality and analytics: to group crash reports, deliver configuration, and match your subscription to your installation</td>
+                    <td>Google Firebase, RevenueCat</td>
+                </tr>
+            </tbody>
+        </table>
+        </div>
+
+        <p>The App does <strong>not</strong> request or use the Android location permission. The approximate location described above is derived by our service providers from the IP address that is inherently visible to any internet service, and is not precise location data.</p>
+
+        <p>We are transparent about one point: this collection is currently <strong>required</strong> and the App does not yet offer an in-app switch to disable analytics and crash reporting. You can stop all collection at any time by uninstalling the App.</p>
+
+        <h2>4. Information We Do Not Collect</h2>
+
+        <p>To be explicit, the App does not collect any of the following:</p>
+
+        <ul>
+            <li><strong>Your DNS queries, browsing history, or web traffic</strong> — see Section 1</li>
+            <li><strong>Your advertising ID</strong> — the App serves no ads, contains no advertising SDK, and the advertising ID permission has been removed from the App entirely</li>
+            <li><strong>Your name, email address, phone number, or postal address</strong> — the App has no sign-up, sign-in, or account system of any kind</li>
+            <li><strong>Your payment card or bank details</strong> — all payments are processed by Google Play; we never see or store payment information</li>
+            <li><strong>Your contacts, messages, photos, videos, audio, files, or calendar</strong></li>
+            <li><strong>Your health, fitness, or biometric data</strong></li>
+            <li><strong>A list of the other apps installed on your device</strong></li>
+        </ul>
+
+        <h2>5. Advertising</h2>
+        <p><strong>The App does not display advertising of any kind.</strong> No advertising or marketing SDK is included in the App, no data is collected or shared for advertising purposes, and no data is shared with advertising networks or data brokers.</p>
+
+        <h2>6. Subscriptions</h2>
+        <p>The App offers an optional premium subscription that unlocks features such as unlimited custom DNS servers, App Lock, and the home screen widget. Subscriptions are sold and processed through <strong>Google Play Billing</strong> and managed using <strong>RevenueCat</strong>, which records your purchase and entitlement status so that your subscription is recognised on your device.</p>
+        <p>Billing, renewal, refunds, and cancellation are handled by Google Play under your Google account settings. You can manage or cancel a subscription at any time in the Google Play Store app.</p>
+
+        <h2>7. Third-Party Service Providers</h2>
+
+        <p>We do not sell, rent, or trade your information. We share information only with the following service providers, who process it on our behalf and are permitted to use it only to provide their service to us:</p>
+
+        <ul>
+            <li><strong>Google Firebase</strong> (Analytics, Crashlytics, Remote Config) — <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy information</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+            <li><strong>RevenueCat</strong> — subscription management. See the <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat Privacy Policy</a></li>
+            <li><strong>Google Play</strong> — app distribution, billing, and the in-app review prompt. See the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+        </ul>
+
+        <p>The DNS provider you select is <strong>not</strong> our service provider. Your device contacts it directly, and your relationship with that provider is governed by its own privacy policy.</p>
+
+        <h2>8. Data Security</h2>
+        <p>All information collected by the App is transmitted using encryption in transit (TLS/HTTPS). Data stored on your device is protected by Android's application sandbox. However, no method of electronic transmission or storage is completely secure, and we cannot guarantee absolute security.</p>
+
+        <h2>9. Data Retention</h2>
+        <p>Information stored on your device remains until you delete it in the App or uninstall the App. Analytics and crash data are retained by our service providers according to their own retention schedules. Subscription and purchase records are retained by RevenueCat and Google Play for as long as necessary to honour your entitlement and to meet legal, tax, and accounting obligations.</p>
+
+        <h2>10. Your Rights and Choices</h2>
+
+        <ul>
+            <li><strong>Stop all collection:</strong> uninstall the App. Because the App has no account system, uninstalling removes all locally stored data and ends any further collection.</li>
+            <li><strong>Disconnect at any time:</strong> turn off the connection in the App, or revoke the VPN permission in your Android settings.</li>
+            <li><strong>Manage your subscription:</strong> through the Google Play Store app.</li>
+            <li><strong>Access, correction, or deletion:</strong> depending on where you live, you may have rights to access, correct, or delete personal information, or to object to processing. Because the App collects no directly identifying information and uses no accounts, we may be unable to link a request to a specific individual. Contact us using the details below and we will do what we reasonably can.</li>
+        </ul>
+
+        <h2>11. Children's Privacy</h2>
+        <p>The App is not directed to children under the age of 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us and we will take appropriate steps to delete it.</p>
+
+        <h2>12. International Data Transfers</h2>
+        <p>Our service providers may process and store information on servers located outside your country of residence, including in the United States. Where required, these transfers are made under appropriate safeguards such as the European Commission's standard contractual clauses.</p>
+
+        <h2>13. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated "Last updated" date. Significant changes will be communicated through the App or its Google Play listing. We encourage you to review this page periodically.</p>
+
+        <div class="contact-section">
+            <h2>14. Contact Us</h2>
+            <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:</p>
+            <p><strong>Email:</strong> <a href="mailto:andevstudioth@gmail.com">andevstudioth@gmail.com</a></p>
+            <p><strong>Developer:</strong> CoolCool Studio</p>
+            <p>We aim to respond to all legitimate requests within 30 days.</p>
+        </div>
+    </div>
+</body>
+</html>
