@@ -1,0 +1,24 @@
+{
+  "tmxCertHashKey": [
+    {
+      "certHashKey": "47wZquOSMc5GQ2SNM1zbDkSVuNzhhKJ0utpZFn6MBic=",
+      "certExpiry": "31/12/2027"
+    },
+    {
+      "certHashKey": "PIApJwHl7TWwQwC+MKWmy+dnAWcrKHtiAjroVLts3cg=",
+      "certExpiry": "15/06/2027"
+    },
+    {
+      "certHashKey": "42ZniI/Y09dIYlwZA5w/3e1onjIS3sGBSh1YO1OXMLA=",
+      "certExpiry": "01/03/2027"
+    },
+    {
+      "certHashKey": "bvTlb2hk7puGbDKF9vbHcsvAkWFDxorQ5MjK0JCueKY=",
+      "certExpiry": "09/11/2026"
+    },
+    {
+      "certHashKey": "dvfZbp3gO+HQ+T+BtRvENnQzyB2wI87aP4z+QSsEZfY=",
+      "certExpiry": "01/01/2026"
+    }
+  ]
+}
