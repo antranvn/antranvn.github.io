@@ -1,5 +1,5 @@
 {
-  "tmxCertificateKeys": [
+  "tmxCertificateKeyConfig": [
     {
       "sha256": "A62FDD14C99DE98D9300923963ECD56148FCFA89C33CEA55778CFD47C7734DF6",
       "expiryDate": "2027-12-31"
