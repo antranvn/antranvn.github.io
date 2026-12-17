@@ -1,24 +1,24 @@
 {
-  "tmxCertificateKeyConfig": [
+  "tmxConfig": [
     {
       "sha256": "0A0361CE25C1F3E32CB4E7091C97EC60A6D50B9BA9992D77E2F81061EDAB2A2F",
-      "expiryDate": "2027-12-31"
+      "expiryDate": "31-12-2027"
     },
     {
       "sha256": "3918A6BB48F173534936795707018EB6D14C389CD82B6AFFE4B2BA9EDF729ADF",
-      "expiryDate": "2027-06-15"
+      "expiryDate": "15-06-2027"
     },
     {
       "sha256": "7651A2CE1ABE9F1B3DE0FA81E0676F814B7EE77938A69C106DC898D71BF06866",
-      "expiryDate": "2027-03-01"
+      "expiryDate": "01-03-2027"
     },
     {
       "sha256": "87AF54562861C8E6A28F54E03A495E4EFCA24ABAF2BFA59CBEF458AE1921A36F",
-      "expiryDate": "2026-11-09"
+      "expiryDate": "09-11-2026"
     },
     {
       "sha256": "FA0996F0FDD8DA08EAB451CECEB3C57FF760E649638E2D47868933F032697BC4",
-      "expiryDate": "2026-01-01"
+      "expiryDate": "01-01-2026"
     }
   ]
 }
