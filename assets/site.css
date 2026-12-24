@@ -228,16 +228,17 @@ footer.slim p { color: var(--soft); }
 .plain.next { border-top: 1px solid var(--line); }
 
 /* Legal text --------------------------------------------------------- */
-.legal { max-width: 46rem; margin-inline: auto; padding: clamp(2rem, 5vw, 4rem) var(--gutter) 6rem; }
+.legal { overflow-wrap: break-word; max-width: 46rem; margin-inline: auto; padding: clamp(2rem, 5vw, 4rem) var(--gutter) 6rem; }
 .legal h1 { font-size: clamp(2.4rem, 6vw, 4rem); }
-.legal .last-updated { margin-top: 1rem; color: var(--soft); }
+.legal h1 + p { margin-top: 1.75rem; }
+.legal h1 + .last-updated { margin-top: 1rem; color: var(--soft); }
 .legal h2 { margin: 3rem 0 0.9rem; font-size: 1.75rem; line-height: 1.15; }
 .legal h3 { margin: 1.9rem 0 0.6rem; font-size: 1.25rem; line-height: 1.25; letter-spacing: -0.01em; }
 .legal p, .legal li { color: #33373f; }
 .legal p + p { margin-top: 1rem; }
 .legal ul { margin: 1rem 0; padding-left: 1.25rem; }
 .legal li + li { margin-top: 0.5rem; }
-.legal strong { color: var(--ink); }
+.legal strong, .legal b { color: var(--ink); }
 .legal a { overflow-wrap: anywhere; }
 .legal .highlight { margin: 2rem 0; padding: 1.5rem; border-radius: 1rem; background: #eef1f6; }
 .legal .highlight h2:first-child { margin-top: 0; }
