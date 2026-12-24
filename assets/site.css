@@ -266,6 +266,7 @@ footer.slim p { color: var(--soft); }
 .legal .highlight h2:first-child { margin-top: 0; }
 .legal .table-wrap { overflow-x: auto; margin: 1.5rem 0; }
 .legal table { min-width: 36rem; font-size: 1rem; }
+.legal .table-fit table { min-width: 0; }
 
 /* Small screens ------------------------------------------------------ */
 @media (max-width: 56rem) {

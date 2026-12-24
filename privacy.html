@@ -34,107 +34,123 @@
 <main id="main" class="legal">
     <div class="container">
         <h1>Privacy Policy</h1>
-        <p class="last-updated">Last updated: September 27, 2025</p>
+        <p class="last-updated">Last updated: December 25, 2026</p>
 
-        <p><strong>CoolCool Studio</strong> ("we," "us," or "our") is committed to protecting your privacy. This Privacy Policy explains how our applications ("the App" or "our Service") handle your information, what data we access, how we use it, and your rights regarding your information.</p>
+        <p>This policy covers the CoolCool Studio apps that link to it. It explains what stays on your phone, what is sent elsewhere, and who receives it.</p>
 
         <div class="highlight">
-            <p><strong>Key Privacy Commitment:</strong> We prioritize your privacy. Our apps are designed to process data locally on your device whenever possible. We do not collect, store, or transmit your personal files, photos, or sensitive content to our servers.</p>
+            <p><strong>The short version</strong></p>
+            <ul>
+                <li>We don't run our own servers. Online features in the apps covered here run on Google Firebase.</li>
+                <li>Most of our apps keep what you enter on your phone.</li>
+                <li>AI features send what you give them, such as a photo or a video link, to Google. Some apps also store your photos online.</li>
+                <li>Our apps use Google and RevenueCat for usage statistics, crash reports and purchases. Some show ads.</li>
+                <li>We don't sell your personal information.</li>
+            </ul>
         </div>
 
-        <h2>1. Definitions</h2>
-        <p><strong>Personal Data:</strong> Information that can be used to identify a specific individual, including but not limited to name, email address, phone number, and device identifiers.</p>
-        <p><strong>Sensitive User Data:</strong> Includes personally identifiable information, financial and payment information, authentication information, contacts, device location, SMS and call-related data, health data, microphone, camera data, and inventory of other apps on the device.</p>
-        <p><strong>Non-Personal Information:</strong> Anonymized data that cannot be used to identify a specific individual, such as aggregated usage statistics and general device information.</p>
+        <h2>1. Which apps this covers</h2>
+        <p>This table lists what each app sends beyond the basics described in section 2.</p>
+        <div class="table-wrap table-fit">
+            <table>
+                <thead>
+                    <tr><th scope="col">App</th><th scope="col">What it sends beyond the basics</th></tr>
+                </thead>
+                <tbody>
+                    <tr><th scope="row">Net Blocker</th><td>Nothing. The firewall runs on your phone. It doesn't read your traffic or send it to us.</td></tr>
+                    <tr><th scope="row">Change DNS Pro</th><td>Your DNS lookups go to the DNS service you choose, under that service's own privacy policy.</td></tr>
+                    <tr><th scope="row">SobrTrack</th><td>Nothing. What you record stays on your phone.</td></tr>
+                    <tr><th scope="row">XAPK Installer</th><td>Data used for ads (section 5).</td></tr>
+                    <tr><th scope="row">Word Search</th><td>Data used for ads (section 5).</td></tr>
+                    <tr><th scope="row">Antique Identifier</th><td>Photos you scan and questions you ask the AI (section 3).</td></tr>
+                    <tr><th scope="row">Jewelry Identifier</th><td>Photos you scan and questions you ask the AI (section 3). The Android app also has a marketplace (section 4) and ads (section 5).</td></tr>
+                    <tr><th scope="row">CalScan</th><td>Photos of meals you scan and descriptions you enter for the AI (section 3). Barcode numbers are looked up in Open Food Facts, a public food database.</td></tr>
+                    <tr><th scope="row">Catchling</th><td>Photos you scan, and your collection when it syncs to your account, including where each catch was made (section 3).</td></tr>
+                    <tr><th scope="row">VidBrief</th><td>Links to the videos you want summarized and questions you ask the AI (section 3).</td></tr>
+                    <tr><th scope="row">PushUp Time</th><td>Your profile and exercise totals, only if you join the leaderboard (section 4).</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p>These apps have their own policies: <a href="https://getironwill.app/privacy/">IronWill</a>, <a href="https://toksweep.app/privacy">TokSweep</a>, <a href="/ChangeDNS/privacy.html">Change DNS</a>, <a href="/AIPhoneCleaner/privacy.html">AI Phone Cleaner</a>, <a href="/FocusReader/privacy.html">Focus Reader</a>, <a href="/SNotes/Snotes_speech_to_text_privacy_policy.html">SNotes</a> and <a href="/ChatbotAI/Privacy_policy.html">ChatbotAI</a>.</p>
 
-        <h2>2. Information We Access and How We Use It</h2>
-
-        <h3>2.1 On-Device Processing</h3>
-        <p>Our apps may require access to certain data on your device to provide core functionality. This may include:</p>
+        <h2>2. The basics: what most of our apps collect</h2>
         <ul>
-            <li><strong>Storage/Media Files:</strong> To perform functions such as file management, photo organization, or content optimization</li>
-            <li><strong>Installed Applications:</strong> To provide app management or optimization features</li>
-            <li><strong>Device Sensors:</strong> Camera, microphone, or other sensors as required for specific app features</li>
+            <li><strong>Usage statistics.</strong> Screens opened, features used, session length, device model, system version, language and approximate region. Google Firebase Analytics collects this with an ID for that installation of the app.</li>
+            <li><strong>Crash reports.</strong> What the app was doing when it failed, and the device it ran on. Google Firebase Crashlytics collects this.</li>
+            <li><strong>Purchases.</strong> Which subscription or purchase you have and whether it's active. RevenueCat manages this with a random ID. Google Play or the App Store takes the payment, and we never see your card details.</li>
+            <li><strong>Emails you send us.</strong> Your address and whatever you write, used to answer you.</li>
         </ul>
-        <p><strong>Important:</strong> All processing of this data occurs locally on your device. We do not upload, store, or transmit your personal files, photos, or other sensitive content to our servers or third parties.</p>
+        <p>Our apps don't currently have a switch to turn off usage statistics and crash reports. Uninstalling the app stops them.</p>
 
-        <h3>2.2 Information We Collect</h3>
-        <p>We collect minimal information necessary to improve our services:</p>
+        <h2>3. Photos and AI features</h2>
+        <p>When you scan something in Antique Identifier, Jewelry Identifier or CalScan:</p>
         <ul>
-            <li><strong>Device Information:</strong> Device model, operating system version, app version, and unique device identifiers for troubleshooting and compatibility purposes</li>
-            <li><strong>Usage Analytics:</strong> How you interact with our app (features used, session duration, crashes) to improve user experience</li>
-            <li><strong>Communication Data:</strong> If you contact us for support, we may collect your email address and the content of your communication</li>
+            <li>The photo is sent to Google's Gemini AI, which returns the result. Questions and descriptions you type for the AI are sent too.</li>
+            <li>A copy of the photo is stored in Google Firebase Storage so the app can show it in your history. It's filed under an ID, not your name. CalScan uses an identifier from your device, and the other two use a random account ID.</li>
+            <li>Deleting a scan in the app also asks Firebase to delete the stored photo. The exception is Jewelry Identifier on iPhone, which removes the scan from your phone only. Contact us to have the stored photo removed.</li>
         </ul>
+        <p><strong>Before you uninstall:</strong> delete your scans in the app first. Uninstalling removes what's on your phone but not the photos already stored online. If you've already uninstalled, contact us and we'll remove the photos if we can identify them.</p>
+        <p><strong>Catchling</strong> sends the photos you scan to an online service to identify the animal. Your collection is kept on your phone and synced to your account, including your photos and the place of each catch.</p>
+        <p><strong>VidBrief</strong> sends the video link, the video's transcript and your questions to Google to create the summary and answers.</p>
+        <p>Please don't scan photos that show people's faces, documents or anything else you want to keep private.</p>
 
-        <h2>3. How We Use Your Information</h2>
-        <p>We use the collected information for the following purposes:</p>
+        <h2>4. Accounts and things other people can see</h2>
+        <h3>PushUp Time leaderboard</h3>
+        <p>You can use PushUp Time without an account. If you sign in with Google or Apple to join the leaderboard, we store your display name, picture, country and exercise totals in Google Firebase. <strong>The leaderboard is public, so anyone can see these.</strong> Your email address is kept with your sign-in and isn't shown.</p>
+        <p>You can delete your account in the app, which removes your leaderboard profile and your sign-in. If you uploaded your own picture, contact us to have the stored file removed as well.</p>
+        <p>The camera image used to count your reps is processed on your phone. It isn't recorded or uploaded.</p>
+        <h3>Jewelry Identifier marketplace (Android)</h3>
+        <p>If you list an item, other users can see its photo, description, price, condition and the general location you enter, along with your username. Your marketplace profile also stores your country. Messages between buyers and sellers are stored in Google Firebase so both people can read them. We may read reported content to deal with the report.</p>
+
+        <h2>5. Ads</h2>
+        <p>XAPK Installer, Word Search and the Android version of Jewelry Identifier can show ads from Google AdMob. Google may use your advertising ID, IP address and device information to show and measure ads. <a href="https://policies.google.com/technologies/partner-sites">Google explains how it uses this data</a>.</p>
+        <p>XAPK Installer and Word Search ask for your consent first in places where the law requires it. On any phone, you can limit ad tracking or reset your advertising ID in the settings. Under some US state laws, using this data for personalized ads can count as "sharing" personal information, even though we don't sell it.</p>
+
+        <h2>6. Permissions</h2>
+        <p>An app only asks for a permission when one of its features needs it, and you can turn it off in your phone's settings. Some examples:</p>
         <ul>
-            <li>To provide and maintain our Service</li>
-            <li>To improve and optimize app performance</li>
-            <li>To understand usage patterns and enhance user experience</li>
-            <li>To provide customer support and respond to inquiries</li>
-            <li>To detect, prevent, and address technical issues</li>
-            <li>To comply with legal obligations</li>
-        </ul>
-
-        <h2>4. Data Sharing and Third-Party Services</h2>
-
-        <h3>4.1 We Do Not Sell Your Data</h3>
-        <p>We do not sell, trade, or rent your personal information to third parties.</p>
-
-        <h3>4.2 Service Providers</h3>
-        <p>We may employ third-party services for:</p>
-        <ul>
-            <li><strong>Analytics:</strong> We use services like Firebase Analytics to understand app usage (anonymized data only)</li>
-            <li><strong>Crash Reporting:</strong> To identify and fix technical issues</li>
-            <li><strong>Payment Processing:</strong> For in-app purchases or subscriptions (we do not store payment information)</li>
-            <li><strong>Advertising:</strong> If applicable, ad networks may collect anonymized data (you can opt-out in app settings)</li>
-        </ul>
-
-        <p>These service providers have access only to the information necessary to perform their functions and are obligated to maintain confidentiality.</p>
-
-        <h2>5. Data Security</h2>
-        <p>We implement appropriate technical and organizational measures to protect your information against unauthorized access, alteration, disclosure, or destruction. These include:</p>
-        <ul>
-            <li>Encryption of data in transit</li>
-            <li>Regular security assessments</li>
-            <li>Limited access to personal information</li>
-            <li>Secure development practices</li>
-        </ul>
-        <p>However, no method of electronic transmission or storage is 100% secure, and we cannot guarantee absolute security.</p>
-
-        <h2>6. Your Rights and Choices</h2>
-        <p>You have the following rights regarding your information:</p>
-        <ul>
-            <li><strong>Access:</strong> Request information about the data we have about you</li>
-            <li><strong>Correction:</strong> Request correction of inaccurate data</li>
-            <li><strong>Deletion:</strong> Request deletion of your personal data</li>
-            <li><strong>Opt-out:</strong> Opt-out of analytics and advertising (available in app settings)</li>
-            <li><strong>Permissions:</strong> Manage app permissions through your device settings</li>
+            <li><strong>VPN (Net Blocker):</strong> runs the firewall on your phone. There is no VPN server.</li>
+            <li><strong>Accessibility (PushUp Time on Android):</strong> detects which app you just opened, so that the apps you chose can be blocked. It doesn't read your screen, messages or typing.</li>
+            <li><strong>Camera:</strong> takes the photos you scan, or counts your reps in PushUp Time.</li>
+            <li><strong>File access (XAPK Installer):</strong> finds and installs the app files you choose. Your files aren't uploaded.</li>
         </ul>
 
-        <h2>7. Data Retention</h2>
-        <p>We retain personal information only for as long as necessary to provide our services and fulfill the purposes outlined in this policy. Analytics data is typically retained for a limited period as determined by the analytics service provider.</p>
-
-        <h2>8. Children's Privacy</h2>
-        <p>Our services are not directed to individuals under the age of 13 (or applicable age in your jurisdiction). We do not knowingly collect personal information from children. If you become aware that a child has provided us with personal information, please contact us, and we will take steps to delete such information.</p>
-
-        <h2>9. International Data Transfers</h2>
-        <p>If you use our services from outside the region where our servers are located, your information may be transferred across international borders. By using our services, you consent to such transfers.</p>
-
-        <h2>10. Changes to This Privacy Policy</h2>
-        <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last updated" date. For significant changes, we may provide additional notice through the app or via email if applicable.</p>
-
-        <h2>11. Compliance</h2>
-        <p>We strive to comply with applicable data protection laws including:</p>
+        <h2>7. Who receives your information</h2>
+        <p>We don't sell your personal information. These companies process it so that our apps work:</p>
         <ul>
-            <li>General Data Protection Regulation (GDPR) for European Union users</li>
-            <li>California Consumer Privacy Act (CCPA) for California residents</li>
-            <li>Other applicable regional privacy laws</li>
+            <li><strong>Google</strong> (Firebase, Gemini, AdMob, Google Play): <a href="https://policies.google.com/privacy">privacy policy</a></li>
+            <li><strong>RevenueCat</strong> (purchases): <a href="https://www.revenuecat.com/privacy/">privacy policy</a></li>
+            <li><strong>Open Food Facts</strong> (barcode lookups in CalScan): <a href="https://world.openfoodfacts.org/privacy">privacy policy</a></li>
+            <li><strong>Apple</strong> (App Store, Sign in with Apple): <a href="https://www.apple.com/legal/privacy/">privacy policy</a></li>
         </ul>
+        <p>We may also share information if the law requires it.</p>
+
+        <h2>8. Where your information is processed</h2>
+        <p>We don't operate our own servers. The companies in section 7 do, and those servers may be outside your country, including in the United States. They use safeguards such as the European Commission's standard contractual clauses when the law requires them.</p>
+
+        <h2>9. How long it's kept</h2>
+        <ul>
+            <li><strong>On your phone:</strong> until you delete it or uninstall the app.</li>
+            <li><strong>Photos stored online:</strong> until they're deleted as described in sections 3 and 4, or you ask us to remove them.</li>
+            <li><strong>Accounts, profiles and listings:</strong> until you delete them, or ask us to remove them.</li>
+            <li><strong>Statistics, crash reports and purchase records:</strong> for the periods set by Google, RevenueCat and the app stores, or as tax and accounting law requires.</li>
+        </ul>
+
+        <h2>10. Your choices and rights</h2>
+        <p>Depending on where you live, you may have the right to see, correct, export or delete your information, or to object to how it's used. This includes rights under the GDPR in Europe and the CCPA in California. Contact us and tell us which app you use. We may need more details to find your information, because most of it isn't linked to your name.</p>
+        <p>If you're in the European Economic Area or the United Kingdom, we rely on these legal grounds: providing the features you ask for, our legitimate interest in keeping our apps working and improving them, and your consent where the law requires it. You can also complain to your local data protection authority.</p>
+
+        <h2>11. Children</h2>
+        <p>Our apps aren't directed to children under 13, and we don't knowingly collect their personal information. If you think a child has given us information, contact us and we'll delete it.</p>
+
+        <h2>12. Security</h2>
+        <p>Information sent from our apps is encrypted on the way. No system is completely secure, so we can't promise that nothing will ever go wrong.</p>
+
+        <h2>13. Changes to this policy</h2>
+        <p>If we change this policy, we'll update this page and the date at the top.</p>
 
         <div class="contact-section">
-            <h2>12. Contact Us</h2>
+            <h2>14. Contact Us</h2>
             <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:</p>
             <p><strong>Email:</strong> <a href="mailto:andevstudioth@gmail.com">andevstudioth@gmail.com</a></p>
             <p><strong>Developer:</strong> CoolCool Studio</p>
