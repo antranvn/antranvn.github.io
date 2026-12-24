@@ -87,7 +87,7 @@ a:hover { text-decoration-thickness: 2px; }
 .hero h1 { max-width: 15ch; font-size: clamp(2.75rem, 7.4vw, 6.75rem); line-height: 0.96; letter-spacing: -0.04em; }
 .hero p { max-width: 36rem; margin-top: 2.25rem; color: var(--soft); font-size: clamp(1.125rem, 1.5vw, 1.375rem); }
 
-.shelf { display: grid; grid-template-columns: repeat(5, 1fr); gap: clamp(0.6rem, 2vw, 1.75rem); margin: clamp(2.25rem, 4.5vw, 4rem) 0 0; padding: 0; list-style: none; }
+.shelf { display: grid; grid-template-columns: repeat(6, 1fr); gap: clamp(0.6rem, 2vw, 1.75rem); margin: clamp(2.25rem, 4.5vw, 4rem) 0 0; padding: 0; list-style: none; }
 .shelf a { display: block; text-decoration: none; }
 .shelf img { width: 100%; border-radius: 22.5%; transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1); }
 .shelf a:hover img { transform: translateY(-8px); }
@@ -110,6 +110,7 @@ a:hover { text-decoration-thickness: 2px; }
 .copy .actions { margin-top: 2rem; }
 .copy .note, .note { margin-top: 1.25rem; font-size: 1rem; }
 
+.toolbento { --bg: #f3ece0; --fg: #1e1b16; --soft: #574f45; --line: rgb(30 27 22 / 0.2); }
 .ironwill { --bg: #0b1a31; --fg: #ffffff; --soft: #cfd6e6; --line: rgb(255 255 255 / 0.2); background: linear-gradient(180deg, #0a1b33, #3a1c38); }
 .pushup { --bg: #64d2ff; --fg: #07131a; --soft: #0c3141; --line: rgb(7 19 26 / 0.22); }
 .netblocker { --bg: #1d62dd; --fg: #ffffff; --soft: #eaf1ff; --line: rgb(255 255 255 / 0.3); }
@@ -126,6 +127,27 @@ a:hover { text-decoration-thickness: 2px; }
 .ironwill .phone { background: #0d1627; padding-top: 1.75rem; }
 .ironwill .phone.urgent { background: #280e13; }
 .device { filter: drop-shadow(0 1.75rem 2.5rem rgb(0 0 0 / 0.3)); }
+
+/* Toolbento's own logo, drawn large: each compartment opens those tools. */
+.bento {
+  align-self: center; display: grid; gap: clamp(0.5rem, 1vw, 0.9rem); aspect-ratio: 1; margin: clamp(3rem, 6vw, 6rem) 0; padding: clamp(0.5rem, 1vw, 0.9rem);
+  grid-template-areas: "pdf pdf pdf images images images" "text text text images images images" "code code qr qr qr qr";
+  grid-template-columns: repeat(6, minmax(0, 1fr)); grid-template-rows: repeat(3, minmax(0, 1fr));
+  border-radius: clamp(1.75rem, 3.4vw, 3rem); background: #1e1b16; list-style: none;
+}
+.bento li { display: grid; }
+.bento a {
+  display: flex; align-items: flex-end; padding: clamp(0.9rem, 1.7vw, 1.6rem); border-radius: clamp(1.2rem, 2.5vw, 2.1rem);
+  color: #fff; font: 600 clamp(1.125rem, 2vw, 1.75rem)/1.08 var(--display); letter-spacing: -0.025em; text-decoration: none;
+}
+.bento a:hover { text-decoration: underline; }
+.bento a:focus-visible { outline-color: #fff; outline-offset: -6px; border-radius: clamp(1.2rem, 2.5vw, 2.1rem); }
+.bento .pdf { grid-area: pdf; } .bento .pdf a { background: #c73a25; }
+.bento .images { grid-area: images; } .bento .images a { background: #a8327e; font-size: clamp(1.4rem, 2.9vw, 2.6rem); }
+.bento .text { grid-area: text; } .bento .text a { background: #e3b341; color: #1e1b16; }
+.bento .text a:focus-visible { outline-color: #1e1b16; }
+.bento .code { grid-area: code; } .bento .code a { background: #4b55c4; }
+.bento .qr { grid-area: qr; } .bento .qr a { background: #0e7490; }
 
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(0.75rem, 1.6vw, 1.5rem); align-items: start; }
 .ironwill .pair { padding-top: clamp(3rem, 6vw, 6rem); margin-bottom: -4rem; }
@@ -252,6 +274,7 @@ footer.slim p { color: var(--soft); }
   .ironwill .pair, .netblocker .split .pair { order: 2; padding-top: 0; }
   .ironwill .pair > :last-child { margin-top: 3.5rem; }
   .netblocker .split .pair > :first-child { margin-top: 3.5rem; }
+  .bento { width: min(100%, 34rem); margin: 0 0 4rem; }
   .pushup .copy { padding-bottom: 0; }
   .trio { max-height: 24rem; }
   .toksweep .split .copy { padding-bottom: 0; }
@@ -267,8 +290,8 @@ footer.slim p { color: var(--soft); }
   .brand { font-size: 1.125rem; }
   .top nav { gap: 0.9rem; }
   .top .wrap { gap: 0.5rem; }
-  .shelf { gap: 0.6rem; }
-  .shelf span { font-size: 0.8125rem; margin-top: 0.6rem; }
+  .shelf { grid-template-columns: repeat(3, 1fr); gap: 1.25rem 1rem; }
+  .shelf span { font-size: 0.9375rem; margin-top: 0.6rem; }
   .trio { grid-template-columns: repeat(2, 1fr); }
   .trio > :last-child { display: none; }
   .btn { padding-inline: 1.15rem; }
