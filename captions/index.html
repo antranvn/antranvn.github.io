@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>Captions</title>
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f5,#141816);--card:light-dark(#fff,#1c211f);--line:light-dark(#dce2df,#313835);--ink:light-dark(#17201c,#e8eeeb);--dim:light-dark(#5a6862,#9baaa3);--go:light-dark(#1f6f5c,#6cc9b0);--go-ink:light-dark(#fff,#0d1a16)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:560px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:17px;margin:0 0 8px;overflow-wrap:anywhere}
+.dim{color:var(--dim);margin:0 0 20px}
+article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
+p.text{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 14px;max-height:220px;overflow-y:auto;-webkit-user-select:text;user-select:text}
+button{font:inherit;font-weight:600;width:100%;min-height:48px;border:1px solid var(--go);border-radius:10px;background:var(--go);color:var(--go-ink);margin-top:8px}
+button.done{background:none;color:var(--go)}
+</style>
+</head>
+<body>
+<main><h1>Captions</h1><p class="dim" id="note">Open this page from the link that Marketing Hub sends.</p><div id="list"></div></main>
+<script>
+// The captions are in the link itself, after the #, so they never reach the website.
+const make = (tag, text, cls) => { const e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; return e; };
+async function copy(text, button, source) {
+  try { await navigator.clipboard.writeText(text); }
+  catch { // no clipboard access: select the text, so it can be copied by hand
+    getSelection().selectAllChildren(source); button.textContent = 'Selected. Tap Copy above the text'; return;
+  }
+  button.textContent = 'Copied ✓'; button.classList.add('done');
+}
+function show() {
+  const list = document.querySelector('#list'), note = document.querySelector('#note');
+  list.replaceChildren();
+  if (location.hash.length < 2) return;
+  let posts;
+  try {
+    const raw = atob(location.hash.slice(1).replace(/-/g, '+').replace(/_/g, '/'));
+    posts = JSON.parse(new TextDecoder().decode(Uint8Array.from(raw, c => c.charCodeAt(0))));
+    if (!Array.isArray(posts)) throw 0;
+  } catch { note.textContent = 'This link is incomplete. Send it again from Marketing Hub.'; return; }
+  note.textContent = posts.length === 1 ? 'Tap to copy, then paste it in your post.' : `${posts.length} posts, in the order you sent them.`;
+  posts.forEach(([name, title, text], n) => {
+    const card = make('article', ''), head = make('h2', (posts.length > 1 ? `${n + 1}. ` : '') + (title || name)), body = make('p', text, 'text');
+    card.append(head, body);
+    const button = (label, value, source) => { const b = make('button', label); b.onclick = () => copy(value, b, source); card.append(b); };
+    if (title) button('Copy title', title, head);
+    button(title ? 'Copy description' : 'Copy caption', text, body);
+    list.append(card);
+  });
+}
+addEventListener('hashchange', show); show();
+</script>
+</body>
+</html>
